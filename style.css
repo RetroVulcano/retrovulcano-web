@@ -160,3 +160,18 @@ footer{margin-top:96px;padding:28px 0;border-top:2px solid var(--line);color:var
   .project,.btn,.links a,.social-links a,.project img{transition:none}
   .project:hover,.social-links a:hover{transform:none}
 }
+
+/* Ajustes móvil y táctil */
+.social-links{grid-template-columns:minmax(0,1fr)}
+.social-links a>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+.text-link{padding-block:8px}
+@media(max-width:520px){
+  .panel{padding:28px 20px}
+  .social-links a{gap:10px;padding:14px}
+}
+@media(pointer:coarse){.links a{padding-block:12px}}
+.pixel-ship{width:min(230px,62%)}
+@media(orientation:landscape) and (max-height:500px){
+  .hero{padding-top:28px}
+  .hero h1{--u:6px}
+}
