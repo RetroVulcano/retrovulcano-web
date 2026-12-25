@@ -93,7 +93,7 @@ h2{margin:0 0 .4em;font:800 clamp(2.2rem,5vw,4rem)/1.02 var(--sans);letter-spaci
 .project:hover img{filter:grayscale(1) contrast(1.06) brightness(1.08)}
 .p2:hover img{filter:grayscale(1) contrast(1.06) brightness(1.23)}
 @keyframes tv{0%,100%{opacity:1}92%{opacity:.9}93%{opacity:1}97%{opacity:.95}98%{opacity:1}}
-.project::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(15,18,38,.86),rgba(15,18,38,.66) 170px,transparent 270px),repeating-linear-gradient(0deg,rgba(0,0,0,.08) 0 1px,transparent 1px 4px)}
+.project::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(15,18,38,.86),rgba(15,18,38,.66) 170px,transparent 270px)}
 .project::after{position:absolute;top:14px;right:14px;padding:4px 8px;border-radius:6px;background:rgba(15,18,38,.85);font:600 .8rem var(--mono);letter-spacing:.12em;color:var(--c)}
 .p1::after{content:'CH 01'}
 .p2::after{content:'CH 02'}
