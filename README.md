@@ -7,7 +7,8 @@ Sitio: https://retrovulcano.es/
 ## Contenido
 
 - `index.html`, `style.css`, `script.js`: la web (HTML, CSS y JavaScript sin dependencias).
-- `pixel-ship.webp`, `orbeautomata.webp`, `pulsayjuega.webp`: recursos gráficos (WebP; el caballero va sin pérdida para conservar el pixel art).
+- `pixel-ship.webp`: el caballero (WebP sin pérdida para conservar el pixel art).
+- `orbeautomata.gif`, `pulsayjuega.gif`: animaciones de los proyectos (en blanco y negro por CSS).
 - `favicon.ico`, `favicon-64.png`, `favicon-64-oscuro.png`, `apple-touch-icon.png`: favicon del casco de RetroVulcano. La versión clara (casco oscuro) es la predeterminada y la oscura (casco blanco) se usa cuando el navegador está en modo oscuro; el icono de Apple lleva fondo sólido.
 - `logo.webp`: casco de RetroVulcano de la barra superior.
 - `og-image.png`: imagen que se muestra al compartir la web en redes (512×512).
@@ -28,4 +29,6 @@ Sitio: https://retrovulcano.es/
 ## Créditos y licencias
 
 - **`pixel-ship.webp`**: ilustración del caballero generada con IA (ChatGPT).
-- El resto de recursos gráficos y textos son propios del autor del sitio.
+- El resto de recursos gráficos y textos son propios del autor del sitio, salvo las imágenes de terceros indicadas a continuación.
+- `orbeautomata.gif`: animación de la sonda Voyager. Cortesía de NASA/JPL-Caltech. Su uso no implica que NASA, JPL o Caltech respalden esta web.
+- `pulsayjuega.gif`: imágenes del videojuego *Knight Lore* (Ultimate Play the Game, 1984). Los derechos pertenecen a sus titulares; se muestran para ilustrar un proyecto sobre la historia de los videojuegos.

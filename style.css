@@ -178,3 +178,6 @@ footer{margin-top:96px;padding:28px 0;border-top:2px solid var(--line);color:var
   .hero{min-height:auto;padding-block:24px}
   .hero h1{--u:6px}
 }
+
+/* GIF de proyectos: ocupan la zona superior para que el texto no los tape */
+.project img{height:calc(100% - 180px);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
