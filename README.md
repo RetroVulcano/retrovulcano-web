@@ -31,4 +31,4 @@ Sitio: https://retrovulcano.es/
 - **`pixel-ship.webp`**: ilustración del caballero generada con IA (ChatGPT).
 - El resto de recursos gráficos y textos son propios del autor del sitio, salvo las imágenes de terceros indicadas a continuación.
 - `orbeautomata.gif`: animación de la sonda Voyager. Cortesía de NASA/JPL-Caltech. Su uso no implica que NASA, JPL o Caltech respalden esta web.
-- `pulsayjuega.gif`: imágenes del videojuego *Knight Lore* (Ultimate Play the Game, 1984). Los derechos pertenecen a sus titulares; se muestran para ilustrar un proyecto sobre la historia de los videojuegos.
+- `pulsayjuega.gif`: imágenes del videojuego *Moon Patrol* en su versión para Commodore 64 (Atarisoft, 1983; original de Irem, 1982). Recortado sin los bordes y guardado a 304×196 sin pérdida; el navegador lo amplía con `image-rendering: pixelated`. Los derechos pertenecen a sus titulares; se muestran para ilustrar un proyecto sobre la historia de los videojuegos.
