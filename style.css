@@ -82,7 +82,8 @@ h2{margin:0 0 .4em;font:800 clamp(2.2rem,5vw,4rem)/1.02 var(--sans);letter-spaci
 .copy{max-width:34rem}
 .copy p{margin:0 0 1em;color:var(--muted)}
 .copy .big{color:var(--text);font-size:1.35rem;line-height:1.45}
-.text-link{display:inline-block;margin-top:8px;color:var(--c1);font-weight:700;border-bottom:2px solid currentColor}
+.copy p a{color:var(--c1);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.copy p a:hover{filter:brightness(1.2)}
 
 .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
 .project{--c:var(--c2);position:relative;isolation:isolate;display:grid;grid-template-rows:1fr auto;min-height:540px;border:2px solid var(--line);border-radius:22px;overflow:hidden;background:var(--ink2);transition:border-color .2s,transform .2s}
@@ -165,8 +166,6 @@ footer{margin-top:96px;padding:28px 0;border-top:2px solid var(--line);color:var
 /* Ajustes móvil y táctil */
 .social-links{grid-template-columns:minmax(0,1fr)}
 .social-links a>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
-.text-link{position:relative}
-.text-link::after{content:"";position:absolute;inset:-8px 0}
 @media(max-width:520px){
   .panel{padding:28px 20px}
   .social-links a{gap:10px;padding:14px}
