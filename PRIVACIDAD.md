@@ -6,4 +6,5 @@
 - No se usa localStorage ni sessionStorage.
 - Las imágenes, SVG, CSS y JavaScript de la web se sirven desde el propio sitio.
 - Los enlaces a Bluesky, Mastodon, openSUSE, OrbeAutomata y Pulsa y Juega son enlaces externos normales: el navegador solo accede a esos sitios si el visitante pulsa el enlace.
+- El enlace de correo (`mailto:`) abre el programa de correo del visitante; la web no recoge ni envía datos.
 - Los enlaces externos se abren con `noopener`; Mastodon conserva `rel="me"` para la verificación de identidad del perfil.
